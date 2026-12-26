@@ -1,6 +1,7 @@
 import React from 'react';
 import { Hero } from '../components/Hero';
 import { About } from '../components/About';
+import { Experience } from '../components/Experience';
 import { Projects } from '../components/Projects';
 import { SkillsMarquee } from '../components/SkillsMarquee';
 import { Milestones } from '../components/Milestones';
@@ -23,6 +24,10 @@ export const HomePage: React.FC = () => {
       </ScrollSection3D>
 
       <ScrollSection3D variant="tiltRight" rotationDeg={2.5}>
+        <Experience />
+      </ScrollSection3D>
+
+      <ScrollSection3D variant="tiltLeft" rotationDeg={2.5}>
         <Projects />
       </ScrollSection3D>
 

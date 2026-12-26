@@ -1,4 +1,4 @@
-import type { SkillCategory, Certification, EducationItem, QuickFact } from '../types';
+import type { SkillCategory, Certification, EducationItem, ExperienceItem, QuickFact } from '../types';
 
 export const personalInfo = {
   name: 'Malith Shehan Sankalpa',
@@ -11,7 +11,7 @@ export const personalInfo = {
     'Python, SQL, PyTorch',
     'MLOps & Data Infrastructure',
   ],
-  bio: 'Final-year Data Science undergraduate focused on building the data infrastructure behind analytics and ML products. Experienced in end-to-end ETL pipelines, relational modeling, and decoupled API serving.',
+  bio: 'Final-year Data Science undergraduate and AI & ML Intern at Sri Lanka Telecom (SLT-Mobitel), focused on building the data infrastructure and intelligent systems behind analytics and ML products.',
   university: 'Sri Lanka Technology Campus (SLTC)',
   degree: 'BSc (Hons) in Data Science',
   batch: '2024 – Present (Final Year)',
@@ -24,9 +24,9 @@ export const personalInfo = {
   github: 'https://github.com/SankalpaMS',
   portfolioUrl: 'https://malithshehan.vercel.app/',
   resumeUrl: '/Malith_Shehan_Resume.pdf',
-  currentRole: 'Leading AI/Data Science layer of 5-member Final Year Project (Personal Finance & Investment App)',
-  openTo: 'Junior / Associate Data Engineer or Data Engineering Intern Roles',
-  summaryText: `Final-year Data Science undergraduate focused on building the data infrastructure behind analytics and ML products. Hands-on with end-to-end pipelines: ingestion, cleaning, validation, transformation, relational modelling in PostgreSQL/MySQL, and serving data through decoupled APIs. Curated an 11,500+ record multilingual dataset, designed a zero cost cloud data stack (PostgreSQL on Supabase/Neon, FastAPI, Hugging Face Hub), and packaged reproducible, version tracked workflows with DagsHub, Docker and GitHub Actions. Strong in Python and SQL, with an ML background that helps in building pipelines data scientists can rely on. Seeking a Junior / Associate Data Engineer or Data Engineering Intern role.`
+  currentRole: 'Artificial Intelligence and Machine Learning Intern at Sri Lanka Telecom (SLT-Mobitel)',
+  openTo: 'Junior / Associate Data Engineer or AI/ML Roles',
+  summaryText: `Final-year Data Science undergraduate and Artificial Intelligence & Machine Learning Intern at Sri Lanka Telecom (SLT-Mobitel), focused on building the data infrastructure behind analytics and ML products. Hands-on with end-to-end pipelines: ingestion, cleaning, validation, transformation, relational modelling in PostgreSQL/MySQL, and serving data through decoupled APIs. Curated an 11,500+ record multilingual dataset, designed a zero cost cloud data stack (PostgreSQL on Supabase/Neon, FastAPI, Hugging Face Hub), and packaged reproducible, version tracked workflows with DagsHub, Docker and GitHub Actions. Strong in Python and SQL, with an ML background that helps in building pipelines data scientists can rely on.`
 };
 
 export const quickFacts: QuickFact[] = [
@@ -43,16 +43,16 @@ export const quickFacts: QuickFact[] = [
     icon: 'MapPin'
   },
   {
-    label: 'Current Leadership',
+    label: 'Current Role',
+    value: 'AI & ML Intern — Sri Lanka Telecom',
+    subtext: 'Dec 2026 – Present • Hybrid',
+    icon: 'Briefcase'
+  },
+  {
+    label: 'Academic Leadership',
     value: 'AI Lead — 5-Member FYP',
     subtext: 'FinTech AI & Microservices',
     icon: 'BrainCircuit'
-  },
-  {
-    label: 'Opportunities',
-    value: 'Open to Data Engineering Roles',
-    subtext: 'Junior / Associate & Internships',
-    icon: 'Briefcase'
   }
 ];
 
@@ -269,6 +269,28 @@ export const certifications: Certification[] = [
     ],
     category: 'Networking',
     featured: true
+  }
+];
+
+export const experienceTimeline: ExperienceItem[] = [
+  {
+    id: 'slt-ai-ml-intern',
+    role: 'Artificial Intelligence and Machine Learning Intern',
+    company: 'Sri Lanka Telecom (SLT-Mobitel)',
+    companyShort: 'SLT',
+    type: 'Internship',
+    period: 'Dec 2026 – Present',
+    location: 'Colombo, Western Province, Sri Lanka',
+    workMode: 'Hybrid',
+    current: true,
+    summary:
+      'Contributing to applied artificial intelligence and machine learning initiatives within Sri Lanka’s national telecommunications and digital services provider, collaborating with engineering teams in a hybrid environment.',
+    highlights: [
+      'Assisting with data preparation, exploratory data analysis, and feature engineering workflows for ML initiatives.',
+      'Supporting machine learning model prototyping, evaluation, and iterative experimentation using Python-based tooling.',
+      'Collaborating with cross-functional teams to document workflows, validate results, and translate business needs into data-driven solutions.'
+    ],
+    skills: ['Python', 'Machine Learning', 'Artificial Intelligence', 'Data Analysis', 'Feature Engineering', 'Model Evaluation']
   }
 ];
 

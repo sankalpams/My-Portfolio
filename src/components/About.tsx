@@ -3,7 +3,8 @@ import {
   Star, 
   Bookmark,
   Sparkles,
-  GraduationCap
+  GraduationCap,
+  Briefcase
 } from 'lucide-react';
 import { personalInfo } from '../data/portfolioData';
 
@@ -43,16 +44,31 @@ export const About: React.FC = () => {
 
             <div className="space-y-4 text-sm sm:text-base text-zinc-600 dark:text-zinc-300 leading-relaxed">
               <p>
-                I'm a <strong className="text-zinc-900 dark:text-white font-semibold">final-year Data Science undergraduate</strong> focused on building the data infrastructure behind modern analytics and ML products. Hands-on with end-to-end pipelines: ingestion, cleaning, validation, transformation, relational modelling in PostgreSQL/MySQL, and serving data through decoupled APIs.
+                I'm a <strong className="text-zinc-900 dark:text-white font-semibold">final-year Data Science undergraduate</strong> and <strong className="text-rose-600 dark:text-rose-300 font-medium">Artificial Intelligence &amp; Machine Learning Intern at Sri Lanka Telecom (SLT-Mobitel)</strong>, focused on building the data infrastructure and intelligent systems behind modern analytics and ML products.
               </p>
 
               <p>
-                Currently studying at <strong className="text-rose-600 dark:text-rose-300 font-medium">Sri Lanka Technology Campus (SLTC)</strong>, I combine strong Python and SQL skills with reproducible workflows (DagsHub, Docker, GitHub Actions) and a practical machine learning background to engineer data systems teams can rely on.
+                Hands-on with end-to-end pipelines — ingestion, cleaning, validation, transformation, relational modelling in PostgreSQL/MySQL, and serving data through decoupled APIs. Currently studying at <strong className="text-rose-600 dark:text-rose-300 font-medium">Sri Lanka Technology Campus (SLTC)</strong>, I combine strong Python and SQL skills with reproducible workflows (DagsHub, Docker, GitHub Actions) and applied ML to engineer systems teams can rely on.
               </p>
             </div>
 
-            {/* Clean Academic Highlight Strip */}
+            {/* Clean Current Role & Academic Highlight Strip */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 font-mono text-xs">
+              <div className="sm:col-span-2 p-4 rounded-2xl bg-white dark:bg-[#09090c] border border-zinc-200 dark:border-zinc-800 card-3d flex items-center gap-3">
+                <div className="p-2.5 rounded-xl bg-sky-50 dark:bg-zinc-900 text-sky-600 dark:text-sky-400 border border-sky-100 dark:border-zinc-800 pill-3d shrink-0">
+                  <Briefcase className="w-4 h-4" />
+                </div>
+                <div className="min-w-0">
+                  <span className="text-[10px] text-zinc-500 dark:text-zinc-400 block uppercase font-medium">Current Industry Role</span>
+                  <span className="text-zinc-800 dark:text-zinc-200 font-semibold text-xs block">
+                    AI &amp; ML Intern — Sri Lanka Telecom (SLT-Mobitel)
+                  </span>
+                  <span className="text-[11px] text-zinc-500 dark:text-zinc-400 block">
+                    Dec 2026 – Present • Colombo, Sri Lanka • Hybrid
+                  </span>
+                </div>
+              </div>
+
               <div className="p-4 rounded-2xl bg-white dark:bg-[#09090c] border border-zinc-200 dark:border-zinc-800 card-3d flex items-center gap-3">
                 <div className="p-2.5 rounded-xl bg-rose-50 dark:bg-zinc-900 text-rose-500 dark:text-rose-400 border border-rose-100 dark:border-zinc-800 pill-3d">
                   <GraduationCap className="w-4 h-4" />

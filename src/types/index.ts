@@ -87,3 +87,18 @@ export interface QuickFact {
   icon: string;
   subtext?: string;
 }
+
+export interface ExperienceItem {
+  id: string;
+  role: string;
+  company: string;
+  companyShort?: string;
+  type: string;
+  period: string;
+  location: string;
+  workMode: string;
+  current?: boolean;
+  summary: string;
+  highlights: string[];
+  skills: string[];
+}

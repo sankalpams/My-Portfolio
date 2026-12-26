@@ -12,9 +12,10 @@ export const Navbar: React.FC = () => {
 
   const navLinks = [
     { num: '01', name: 'OVERVIEW', target: '#/' },
-    { num: '02', name: 'PROJECTS', target: '#/projects' },
-    { num: '03', name: 'MILESTONES', target: isHome ? '#milestones' : '#/' },
-    { num: '04', name: 'CONTACT', target: '#/contact' },
+    { num: '02', name: 'EXPERIENCE', target: isHome ? '#experience' : '#/' },
+    { num: '03', name: 'PROJECTS', target: '#/projects' },
+    { num: '04', name: 'MILESTONES', target: isHome ? '#milestones' : '#/' },
+    { num: '05', name: 'CONTACT', target: '#/contact' },
   ];
 
   useEffect(() => {
