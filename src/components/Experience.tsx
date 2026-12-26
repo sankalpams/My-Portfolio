@@ -72,12 +72,24 @@ export const Experience: React.FC = () => {
                   </div>
 
                   {/* Role & Company Header */}
-                  <div className="flex items-start gap-4 mb-5">
-                    <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-sky-500/15 via-cyan-500/10 to-emerald-500/15 border border-sky-500/30 dark:border-sky-400/25 flex flex-col items-center justify-center shrink-0 pill-3d">
-                      <span className="font-display font-black text-xs sm:text-sm tracking-wider text-sky-700 dark:text-sky-300">
-                        {exp.companyShort || 'CO'}
-                      </span>
-                    </div>
+                  <div className="flex flex-col sm:flex-row sm:items-center gap-4 mb-5">
+                    {exp.logo ? (
+                      <div className="w-16 h-16 sm:w-20 sm:h-20 aspect-square p-1.5 rounded-2xl bg-white border border-zinc-200 dark:border-zinc-700/80 flex items-center justify-center shrink-0 shadow-sm pill-3d overflow-hidden">
+                        <img
+                          src={exp.logo}
+                          alt={`${exp.company} logo`}
+                          loading="lazy"
+                          decoding="async"
+                          className="w-full h-full object-contain"
+                        />
+                      </div>
+                    ) : (
+                      <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-sky-500/15 via-cyan-500/10 to-emerald-500/15 border border-sky-500/30 dark:border-sky-400/25 flex flex-col items-center justify-center shrink-0 pill-3d">
+                        <span className="font-display font-black text-xs sm:text-sm tracking-wider text-sky-700 dark:text-sky-300">
+                          {exp.companyShort || 'CO'}
+                        </span>
+                      </div>
+                    )}
 
                     <div className="min-w-0">
                       <h3 className="text-lg sm:text-xl font-display font-bold text-zinc-900 dark:text-white group-hover:text-rose-600 dark:group-hover:text-rose-300 transition-colors">

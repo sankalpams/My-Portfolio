@@ -93,6 +93,7 @@ export interface ExperienceItem {
   role: string;
   company: string;
   companyShort?: string;
+  logo?: string;
   type: string;
   period: string;
   location: string;

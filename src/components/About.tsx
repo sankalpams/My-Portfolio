@@ -3,8 +3,7 @@ import {
   Star, 
   Bookmark,
   Sparkles,
-  GraduationCap,
-  Briefcase
+  GraduationCap
 } from 'lucide-react';
 import { personalInfo } from '../data/portfolioData';
 
@@ -54,9 +53,15 @@ export const About: React.FC = () => {
 
             {/* Clean Current Role & Academic Highlight Strip */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 font-mono text-xs">
-              <div className="sm:col-span-2 p-4 rounded-2xl bg-white dark:bg-[#09090c] border border-zinc-200 dark:border-zinc-800 card-3d flex items-center gap-3">
-                <div className="p-2.5 rounded-xl bg-sky-50 dark:bg-zinc-900 text-sky-600 dark:text-sky-400 border border-sky-100 dark:border-zinc-800 pill-3d shrink-0">
-                  <Briefcase className="w-4 h-4" />
+              <div className="sm:col-span-2 p-4 rounded-2xl bg-white dark:bg-[#09090c] border border-zinc-200 dark:border-zinc-800 card-3d flex items-center gap-3.5">
+                <div className="w-12 h-12 aspect-square p-1 rounded-xl bg-white border border-zinc-200 dark:border-zinc-700/80 flex items-center justify-center shrink-0 pill-3d overflow-hidden">
+                  <img
+                    src="/slt_mobitel_logo.png"
+                    alt="SLT-Mobitel logo"
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-contain"
+                  />
                 </div>
                 <div className="min-w-0">
                   <span className="text-[10px] text-zinc-500 dark:text-zinc-400 block uppercase font-medium">Current Industry Role</span>

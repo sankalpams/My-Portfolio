@@ -278,6 +278,7 @@ export const experienceTimeline: ExperienceItem[] = [
     role: 'Artificial Intelligence and Machine Learning Intern',
     company: 'Sri Lanka Telecom (SLT-Mobitel)',
     companyShort: 'SLT',
+    logo: '/slt_mobitel_logo.png',
     type: 'Internship',
     period: 'Dec 2026 – Present',
     location: 'Colombo, Western Province, Sri Lanka',
