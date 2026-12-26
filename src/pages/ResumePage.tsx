@@ -12,7 +12,7 @@ import {
   Cpu
 } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from '../components/Icons';
-import { personalInfo } from '../data/portfolioData';
+import { personalInfo, experienceTimeline } from '../data/portfolioData';
 import { useRouter } from '../router/RouterContext';
 
 export const ResumePage: React.FC = () => {
@@ -117,8 +117,39 @@ export const ResumePage: React.FC = () => {
               PROFESSIONAL SUMMARY
             </h2>
             <p className="text-xs sm:text-sm text-zinc-700 dark:text-zinc-300 print:text-zinc-800 leading-relaxed">
-              Final-year Data Science undergraduate focused on building the data infrastructure behind analytics and ML products. Hands-on with end-to-end pipelines: ingestion, cleaning, validation, transformation, relational modelling in PostgreSQL/MySQL, and serving data through decoupled APIs. Curated an 11,500+ record multilingual dataset, designed a zero cost cloud data stack (PostgreSQL on Supabase/Neon, FastAPI, Hugging Face Hub), and packaged reproducible, version tracked workflows with DagsHub, Docker and GitHub Actions. Strong in Python and SQL, with an ML background that helps in building pipelines data scientists can rely on. Seeking a Junior / Associate Data Engineer or Data Engineering Intern role.
+              {personalInfo.summaryText}
             </p>
+          </div>
+
+          {/* Experience */}
+          <div>
+            <h2 className="text-xs font-mono uppercase tracking-wider text-rose-600 dark:text-rose-400 print:text-zinc-900 font-bold mb-3 flex items-center gap-1.5">
+              <Briefcase className="w-4 h-4 print:hidden" />
+              EXPERIENCE
+            </h2>
+
+            <div className="space-y-4">
+              {experienceTimeline.map((exp) => (
+                <div key={exp.id} className="text-xs sm:text-sm">
+                  <div className="flex flex-wrap justify-between items-baseline gap-1">
+                    <span className="font-display font-bold text-zinc-900 dark:text-zinc-100 print:text-black">
+                      {exp.role} — {exp.company}
+                    </span>
+                    <span className="text-[11px] font-mono text-rose-600 dark:text-rose-400 print:text-zinc-600 font-semibold">
+                      {exp.period}
+                    </span>
+                  </div>
+                  <div className="text-[11px] font-mono text-zinc-500 dark:text-zinc-400 print:text-zinc-600 mb-1.5">
+                    {exp.type} · {exp.location} · {exp.workMode}
+                  </div>
+                  <ul className="space-y-1 text-xs text-zinc-600 dark:text-zinc-300 print:text-zinc-700 pl-4 list-disc">
+                    {exp.highlights.map((item, idx) => (
+                      <li key={idx}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
           </div>
 
           {/* Technical Skills */}
