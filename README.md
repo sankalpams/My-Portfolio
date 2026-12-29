@@ -1,6 +1,6 @@
 # Hi, I'm Malith Shehan 👋
 
-I'm a fourth-year Data Science undergraduate at Sri Lanka Technology Campus (SLTC), driven by curiosity about how data and AI can solve real problems.
+I'm an AI & ML Intern at Sri Lanka Telecom (SLT-Mobitel) and a final-year Data Science undergraduate at Sri Lanka Technology Campus (SLTC), driven by curiosity about how data and AI can solve real problems.
 
 ## What I Do
 

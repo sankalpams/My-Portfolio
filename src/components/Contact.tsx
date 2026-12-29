@@ -210,7 +210,7 @@ export const Contact: React.FC<ContactProps> = ({ onOpenResume }) => {
               Send a Direct Message
             </h3>
             <p className="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400 mb-6">
-              Drop a note for internship inquiries, ML discussions, or project collaboration.
+              Drop a note about graduate roles, ML discussions, or project collaboration.
             </p>
 
             {submitted ? (
@@ -251,7 +251,7 @@ export const Contact: React.FC<ContactProps> = ({ onOpenResume }) => {
                   <label className="block text-zinc-600 dark:text-zinc-400 mb-1.5 uppercase tracking-wider text-[10px] font-medium">Subject</label>
                   <input
                     type="text"
-                    placeholder="DS / ML Internship Opportunity"
+                    placeholder="Graduate ML Engineer role"
                     value={formData.subject}
                     onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                     className="w-full px-3.5 py-2.5 rounded-xl bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-900 dark:text-white placeholder:text-zinc-400 dark:placeholder:text-zinc-600 focus:outline-none focus:border-rose-500 transition-colors pill-3d"

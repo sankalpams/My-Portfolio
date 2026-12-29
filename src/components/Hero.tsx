@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { 
   GraduationCap, 
-  Cpu, 
+  Cpu, Briefcase,
   Code2, 
   ArrowRight,
   FileText
@@ -104,6 +104,17 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
                 <div className="sm:col-span-8 text-zinc-800 dark:text-zinc-200 font-medium">
                   <span className="font-semibold text-zinc-900 dark:text-white">{personalInfo.degree}</span>
                   <div className="text-zinc-500 dark:text-zinc-400 text-[11px]">{personalInfo.university}</div>
+                </div>
+              </div>
+
+              {/* Current Role */}
+              <div className="py-3 grid grid-cols-1 sm:grid-cols-12 gap-2 items-baseline">
+                <div className="sm:col-span-4 text-zinc-500 dark:text-zinc-400 uppercase flex items-center gap-1.5 font-medium">
+                  <Briefcase className="w-3.5 h-3.5 text-zinc-500 dark:text-zinc-400" />
+                  <span>CURRENT ROLE</span>
+                </div>
+                <div className="sm:col-span-8 text-zinc-800 dark:text-zinc-200 font-semibold">
+                  AI &amp; ML Intern — SLT-Mobitel
                 </div>
               </div>
 

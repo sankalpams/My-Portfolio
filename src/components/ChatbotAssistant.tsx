@@ -15,7 +15,7 @@ export const ChatbotAssistant: React.FC = () => {
   const [messages, setMessages] = useState<Message[]>([
     {
       sender: 'bot',
-      text: `Hi there! 👋 I am Malith AI. Ask me anything about Malith's Data Science coursework at SLTC, his GNN/explainable AI projects, Final Year Project leadership, or contact info!`,
+      text: `Hi there! 👋 I am Malith AI. Ask me anything about Malith's AI & ML internship at SLT-Mobitel, his Data Science studies at SLTC, his GNN/explainable AI projects, Final Year Project leadership, or contact info!`,
       timestamp: 'Just now'
     }
   ]);
@@ -25,7 +25,8 @@ export const ChatbotAssistant: React.FC = () => {
   const suggestionPrompts = [
     'What is your tech stack?',
     'Tell me about your Final Year Project',
-    'Are you open for DS internships?',
+    'What do you do at SLT-Mobitel?',
+    'Are you open to full-time roles?',
     'How do I contact you?'
   ];
 
@@ -51,8 +52,12 @@ export const ChatbotAssistant: React.FC = () => {
 • He integrated SHAP & LIME for 100% explainable recommendations in a 3-layer architecture (Flutter client, decoupled Python AI microservices, and Supabase data layer).`;
     }
 
+    if (q.includes('slt') || q.includes('mobitel') || q.includes('telecom') || q.includes('currently') || q.includes('work')) {
+      return `Malith is an **AI & ML Intern at Sri Lanka Telecom (SLT-Mobitel)**, building data pipelines and machine learning solutions alongside his final year of BSc (Hons) Data Science at SLTC.`;
+    }
+
     if (q.includes('open') || q.includes('intern') || q.includes('role') || q.includes('job') || q.includes('hire')) {
-      return `Yes! Malith is actively open to **Data Science, Machine Learning Engineer, and Data Analyst** internship or entry-level roles (Batch 2024–2027, 4th Year undergraduate at SLTC). He is available for remote or on-site roles.`;
+      return `Malith is currently an **AI & ML Intern at Sri Lanka Telecom (SLT-Mobitel)** while completing his final year at SLTC. He is open to **graduate / entry-level Data Science, Machine Learning Engineer, and Data Engineer** roles after graduation (remote or on-site).`;
     }
 
     if (q.includes('contact') || q.includes('email') || q.includes('phone') || q.includes('linkedin') || q.includes('reach')) {
@@ -79,7 +84,7 @@ export const ChatbotAssistant: React.FC = () => {
       return `Malith developed **SmartCare Hospital**, a clinical risk prediction system using calibrated Logistic Regression, conducting deep audit checks to eliminate dataset artifacts and target leakage for dependable healthcare triage.`;
     }
 
-    return `Thanks for asking! Malith is a 4th-year Data Science undergraduate at SLTC with deep expertise across the ML lifecycle — from data cleaning and feature engineering to GNNs, LSTMs, BERT, and explainable AI (SHAP/LIME). Would you like to check his projects, resume, or contact details?`;
+    return `Thanks for asking! Malith is an AI & ML Intern at SLT-Mobitel and a final-year Data Science undergraduate at SLTC with deep expertise across the ML lifecycle — from data cleaning and feature engineering to GNNs, LSTMs, BERT, and explainable AI (SHAP/LIME). Would you like to check his projects, resume, or contact details?`;
   };
 
   const handleSend = (textToSend?: string) => {

@@ -104,6 +104,9 @@ export const TerminalPage: React.FC = () => {
                 🎓 <strong className="text-zinc-200">{personalInfo.university}</strong> — {personalInfo.degree} ({personalInfo.batch})
               </div>
               <div className="text-zinc-400">
+                💼 <strong className="text-zinc-200">Current role:</strong> {personalInfo.currentRole}
+              </div>
+              <div className="text-zinc-400">
                 📍 <strong className="text-zinc-200">Location:</strong> {personalInfo.location}
               </div>
             </div>
