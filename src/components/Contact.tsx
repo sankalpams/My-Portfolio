@@ -58,7 +58,7 @@ export const Contact: React.FC<ContactProps> = ({ onOpenResume }) => {
           origin: { y: 0.75 },
           colors: ['#fda4af', '#f43f5e', '#38bdf8', '#ffffff']
         });
-      } catch (err) {}
+      } catch { /* confetti is optional */ }
 
       setFormData({ name: '', email: '', subject: '', message: '' });
       setTimeout(() => setSubmitted(false), 6000);

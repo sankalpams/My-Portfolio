@@ -55,7 +55,7 @@ export const projectsData: Project[] = [
       { label: 'Transparency', value: 'SHAP / LIME', subtext: '100% Explained Inferences' }
     ],
     githubUrl: 'https://github.com/SankalpaMS',
-    image: '/financial_ai_thumb.jpg',
+    image: '/financial_ai_thumb.webp',
     featured: true,
     accentColor: '#06b6d4'
   },
@@ -105,7 +105,7 @@ export const projectsData: Project[] = [
     ],
     githubUrl: 'https://github.com/Ravindi373/SmartCare-Hospital.git',
     liveUrl: 'https://smartcare-hospital-group2.streamlit.app/',
-    image: '/smartcare_thumb.png',
+    image: '/smartcare_thumb.webp',
     featured: true,
     accentColor: '#38bdf8'
   },
@@ -156,7 +156,7 @@ export const projectsData: Project[] = [
     ],
     githubUrl: 'https://github.com/sankalpams/OGBN-Arxiv-GNN-Classification.git',
     liveUrl: 'https://sankalpams-ogbn-arxiv-gnn-classification-dashboardapp-2jve1n.streamlit.app/',
-    image: '/ogbn_arxiv_thumb.png',
+    image: '/ogbn_arxiv_thumb.webp',
     featured: true,
     accentColor: '#818cf8'
   },
@@ -226,7 +226,7 @@ export const projectsData: Project[] = [
       { label: 'Architecture', value: 'Cascade + RAG', subtext: 'XLM-RoBERTa + BM25 + Gemini' }
     ],
     githubUrl: 'https://github.com/ThilaniDilmani/public-pulse-srilanka',
-    image: '/public_pulse_thumb.png',
+    image: '/public_pulse_thumb.webp',
     featured: true,
     accentColor: '#f43f5e'
   },
@@ -277,7 +277,7 @@ export const projectsData: Project[] = [
     githubUrl: 'https://github.com/sankalpams/End-to-End-Customer-Churn-Prediction-with-Full-MLOps-Pipeline.git',
     dagshubUrl: 'https://dagshub.com/thilanisenarath403/churn-mlops-project',
     liveUrl: 'https://dagshub.com/thilanisenarath403/churn-mlops-project',
-    image: '/churn_mlops_thumb.jpg',
+    image: '/churn_mlops_thumb.webp',
     featured: true,
     accentColor: '#10b981'
   },
@@ -334,7 +334,7 @@ export const projectsData: Project[] = [
     ],
     githubUrl: 'https://github.com/sankalpams/My-Portfolio',
     liveUrl: 'https://sankalpams.github.io/My-Portfolio/',
-    image: '/portfolio_showcase_thumb.jpg',
+    image: '/portfolio_showcase_thumb.webp',
     featured: true,
     accentColor: '#f43f5e'
   },
@@ -383,7 +383,7 @@ export const projectsData: Project[] = [
       { label: 'Automation', value: 'Event-Driven', subtext: 'Threshold Actuation' }
     ],
     githubUrl: 'https://github.com/SankalpaMS',
-    image: '/sapro_greenhouse_thumb.jpg',
+    image: '/sapro_greenhouse_thumb.webp',
     featured: false,
     accentColor: '#f59e0b'
   }

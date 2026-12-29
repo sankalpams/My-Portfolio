@@ -63,7 +63,7 @@ export const ProjectDetailsPage: React.FC = () => {
             {/* Visual Screenshot Showcase */}
             <div className="mb-6 rounded-2xl overflow-hidden border border-zinc-800 bg-black/40 shadow-inner group">
               <img 
-                src="/financial_ai_thumb.jpg" 
+                src="/financial_ai_thumb.webp" 
                 alt="AI-Based Personalized Financial Coaching & Sandbox Investment Training App" 
                 loading="lazy"
                 decoding="async"
@@ -116,7 +116,7 @@ export const ProjectDetailsPage: React.FC = () => {
             {/* Visual Screenshot Showcase */}
             <div className="mb-6 rounded-2xl overflow-hidden border border-zinc-800 bg-black/40 shadow-inner group">
               <img 
-                src="/smartcare_thumb.png" 
+                src="/smartcare_thumb.webp" 
                 alt="SmartCare Clinical Intake & Diagnostics" 
                 loading="lazy"
                 decoding="async"
@@ -169,7 +169,7 @@ export const ProjectDetailsPage: React.FC = () => {
             {/* Visual Screenshot Showcase */}
             <div className="mb-6 rounded-2xl overflow-hidden border border-zinc-800 bg-black/40 shadow-inner group">
               <img 
-                src="/ogbn_arxiv_thumb.png" 
+                src="/ogbn_arxiv_thumb.webp" 
                 alt="OGBN-Arxiv Deep Graph Intelligence Suite" 
                 loading="lazy"
                 decoding="async"
@@ -227,7 +227,7 @@ export const ProjectDetailsPage: React.FC = () => {
             {/* Visual Screenshot Showcase */}
             <div className="mb-6 rounded-2xl overflow-hidden border border-zinc-800 bg-black/40 shadow-inner group">
               <img 
-                src="/public_pulse_thumb.png" 
+                src="/public_pulse_thumb.webp" 
                 alt="Public Pulse Sri Lankan Civic Intelligence NLP Platform" 
                 loading="lazy"
                 decoding="async"
@@ -280,7 +280,7 @@ export const ProjectDetailsPage: React.FC = () => {
             {/* Visual Screenshot Showcase */}
             <div className="mb-6 rounded-2xl overflow-hidden border border-zinc-800 bg-black/40 shadow-inner group">
               <img 
-                src="/churn_mlops_thumb.jpg" 
+                src="/churn_mlops_thumb.webp" 
                 alt="End-to-End Customer Churn Prediction with MLOps Pipeline" 
                 loading="lazy"
                 decoding="async"
@@ -333,7 +333,7 @@ export const ProjectDetailsPage: React.FC = () => {
             {/* Visual Screenshot Showcase */}
             <div className="mb-6 rounded-2xl overflow-hidden border border-zinc-800 bg-black/40 shadow-inner group">
               <img 
-                src="/portfolio_showcase_thumb.jpg" 
+                src="/portfolio_showcase_thumb.webp" 
                 alt="My Portfolio Web Showcase" 
                 loading="lazy"
                 decoding="async"
@@ -386,7 +386,7 @@ export const ProjectDetailsPage: React.FC = () => {
             {/* Visual Screenshot Showcase */}
             <div className="mb-6 rounded-2xl overflow-hidden border border-zinc-800 bg-black/40 shadow-inner group">
               <img 
-                src="/sapro_greenhouse_thumb.jpg" 
+                src="/sapro_greenhouse_thumb.webp" 
                 alt="SAPRO v1.0 Smart Greenhouse Management System" 
                 loading="lazy"
                 decoding="async"

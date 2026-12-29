@@ -36,7 +36,7 @@ export const Projects: React.FC = () => {
 
             <div className="relative rounded-xl overflow-hidden border border-zinc-800/90 aspect-[16/8] sm:aspect-[16/7.5] group/thumb">
               <img 
-                src="/financial_ai_thumb.jpg" 
+                src="/financial_ai_thumb.webp" 
                 alt="AI Financial Coaching & Sandbox Investment Training App" 
                 loading="lazy"
                 decoding="async"
@@ -75,7 +75,7 @@ export const Projects: React.FC = () => {
 
             <div className="relative rounded-xl overflow-hidden border border-zinc-800/90 aspect-[16/8] sm:aspect-[16/7.5] group/thumb">
               <img 
-                src="/smartcare_thumb.png" 
+                src="/smartcare_thumb.webp" 
                 alt="SmartCare Clinical Intake & Diagnostics" 
                 loading="lazy"
                 decoding="async"
@@ -112,7 +112,7 @@ export const Projects: React.FC = () => {
 
             <div className="relative rounded-xl overflow-hidden border border-zinc-800/90 aspect-[16/8] sm:aspect-[16/7.5] group/thumb">
               <img 
-                src="/ogbn_arxiv_thumb.png" 
+                src="/ogbn_arxiv_thumb.webp" 
                 alt="OGBN-Arxiv Deep Graph Intelligence Suite" 
                 loading="lazy"
                 decoding="async"
@@ -151,7 +151,7 @@ export const Projects: React.FC = () => {
 
             <div className="relative rounded-xl overflow-hidden border border-zinc-800/90 aspect-[16/8] sm:aspect-[16/7.5] group/thumb">
               <img 
-                src="/public_pulse_thumb.png" 
+                src="/public_pulse_thumb.webp" 
                 alt="Public Pulse Trilingual NLP Cascade Dashboard" 
                 loading="lazy"
                 decoding="async"
@@ -190,7 +190,7 @@ export const Projects: React.FC = () => {
 
             <div className="relative rounded-xl overflow-hidden border border-zinc-800/90 aspect-[16/8] sm:aspect-[16/7.5] group/thumb">
               <img 
-                src="/churn_mlops_thumb.jpg" 
+                src="/churn_mlops_thumb.webp" 
                 alt="End-to-End Customer Churn MLOps Pipeline" 
                 loading="lazy"
                 decoding="async"
@@ -229,7 +229,7 @@ export const Projects: React.FC = () => {
 
             <div className="relative rounded-xl overflow-hidden border border-zinc-800/90 aspect-[16/8] sm:aspect-[16/7.5] group/thumb">
               <img 
-                src="/portfolio_showcase_thumb.jpg" 
+                src="/portfolio_showcase_thumb.webp" 
                 alt="My Portfolio Web Showcase" 
                 loading="lazy"
                 decoding="async"
@@ -268,7 +268,7 @@ export const Projects: React.FC = () => {
 
             <div className="relative rounded-xl overflow-hidden border border-zinc-800/90 aspect-[16/8] sm:aspect-[16/7.5] group/thumb">
               <img 
-                src="/sapro_greenhouse_thumb.jpg" 
+                src="/sapro_greenhouse_thumb.webp" 
                 alt="SAPRO v1.0 Smart Greenhouse Management System" 
                 loading="lazy"
                 decoding="async"

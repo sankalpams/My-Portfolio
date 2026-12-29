@@ -46,7 +46,6 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       setSystemTheme(e.matches ? 'dark' : 'light');
     };
 
-    setSystemTheme(mediaQuery.matches ? 'dark' : 'light');
     mediaQuery.addEventListener('change', handleChange);
     return () => mediaQuery.removeEventListener('change', handleChange);
   }, []);

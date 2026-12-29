@@ -11,14 +11,33 @@ import { useRouter } from '../router/RouterContext';
 
 type Board = number[][];
 
+const addRandomTile = (currentBoard: Board): Board => {
+  const emptyCells: { r: number; c: number }[] = [];
+  for (let r = 0; r < 4; r++) {
+    for (let c = 0; c < 4; c++) {
+      if (currentBoard[r][c] === 0) {
+        emptyCells.push({ r, c });
+      }
+    }
+  }
+  if (emptyCells.length === 0) return currentBoard;
+
+  const randomCell = emptyCells[Math.floor(Math.random() * emptyCells.length)];
+  const newBoard = currentBoard.map(row => [...row]);
+  newBoard[randomCell.r][randomCell.c] = Math.random() < 0.9 ? 2 : 4;
+  return newBoard;
+};
+
+const EMPTY_BOARD: Board = [
+  [0, 0, 0, 0],
+  [0, 0, 0, 0],
+  [0, 0, 0, 0],
+  [0, 0, 0, 0],
+];
+
 export const ArcadePage: React.FC = () => {
   const { navigate } = useRouter();
-  const [board, setBoard] = useState<Board>([
-    [0, 0, 0, 0],
-    [0, 0, 0, 0],
-    [0, 0, 0, 0],
-    [0, 0, 0, 0],
-  ]);
+  const [board, setBoard] = useState<Board>(() => addRandomTile(addRandomTile(EMPTY_BOARD)));
   const [score, setScore] = useState(0);
   const [bestScore, setBestScore] = useState(() => {
     return Number(localStorage.getItem('2048-best-score') || 0);
@@ -26,22 +45,6 @@ export const ArcadePage: React.FC = () => {
   const [gameOver, setGameOver] = useState(false);
   const [won2048, setWon2048] = useState(false);
 
-  const addRandomTile = (currentBoard: Board): Board => {
-    const emptyCells: { r: number; c: number }[] = [];
-    for (let r = 0; r < 4; r++) {
-      for (let c = 0; c < 4; c++) {
-        if (currentBoard[r][c] === 0) {
-          emptyCells.push({ r, c });
-        }
-      }
-    }
-    if (emptyCells.length === 0) return currentBoard;
-
-    const randomCell = emptyCells[Math.floor(Math.random() * emptyCells.length)];
-    const newBoard = currentBoard.map(row => [...row]);
-    newBoard[randomCell.r][randomCell.c] = Math.random() < 0.9 ? 2 : 4;
-    return newBoard;
-  };
 
   const startNewGame = useCallback(() => {
     let newBoard: Board = [
@@ -57,10 +60,6 @@ export const ArcadePage: React.FC = () => {
     setGameOver(false);
     setWon2048(false);
   }, []);
-
-  useEffect(() => {
-    startNewGame();
-  }, [startNewGame]);
 
   const slideAndMergeRow = (row: number[]) => {
     const nonZero = row.filter(val => val !== 0);
@@ -150,7 +149,7 @@ export const ArcadePage: React.FC = () => {
         setWon2048(true);
         try {
           confetti({ particleCount: 100, spread: 70, origin: { y: 0.6 } });
-        } catch (e) {}
+        } catch { /* confetti is optional */ }
       }
 
       setScore(prev => {

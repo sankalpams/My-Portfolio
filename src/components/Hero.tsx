@@ -170,7 +170,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
               <div className="relative z-10 group w-full flex justify-center items-center">
                 <div className="relative [mask-image:linear-gradient(to_bottom,black_86%,transparent_100%)] w-full flex justify-center items-center">
                   <img 
-                    src="/malith_cutout.png" 
+                    src="/malith_cutout.webp" 
                     alt="Malith Shehan Sankalpa" 
                     fetchPriority="high"
                     decoding="async"
